@@ -53,16 +53,6 @@ npm run dev
 
 The browser preview saves its local data in browser storage. Native commands and SQLite storage are available in the Tauri app.
 
-### Build Android
-
-```powershell
-npm ci
-npm run tauri -- android init
-npm run tauri -- android build --debug --target aarch64 --split-per-abi
-```
-
-The ARM64 debug APK is written to `src-tauri/gen/android/app/build/outputs/apk/arm64/debug/app-arm64-debug.apk`. To rebuild only Android and install over an existing debug app, follow [the Android-only update steps](BUILDING.md#update-the-android-app-only).
-
 ## Verify
 
 ```powershell
