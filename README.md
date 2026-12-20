@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/groupgravity-banner.svg" alt="GroupGravity — Find the common ground" width="100%">
+  <img src="docs/groupgravity-banner.png" alt="GroupGravity — Find the common ground" width="100%">
   <br>
   <p>
     <strong>Stop negotiating. Find the common ground.</strong><br>
